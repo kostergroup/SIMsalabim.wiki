@@ -1,6 +1,7 @@
-# The SIMsalabim project
+*  The SIMsalabim project
 
-* Features of SIMsalabim and ZimT
+
+** Features of SIMsalabim and ZimT
 
 | Feature     | SIMsalabim project |
 |-------------+--------------------|
