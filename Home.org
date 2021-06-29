@@ -1,6 +1,5 @@
 *  The SIMsalabim project
-
-
+[[https://user-images.githubusercontent.com/64084163/123826083-bdf2d400-d8ff-11eb-8c9e-ad372d72f2cc.png][Logo]]
 ** Features of SIMsalabim and ZimT
 
 | Feature     | SIMsalabim project |
