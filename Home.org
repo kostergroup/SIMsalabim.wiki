@@ -1,0 +1,27 @@
+# The SIMsalabim project
+
+* Features of SIMsalabim and ZimT
+
+| Feature     | SIMsalabim project |
+|-------------+--------------------|
+| free        | :heavy_check_mark: |
+| scripting   | :heavy_check_mark: |
+| ions        | :heavy_check_mark: |
+| transient   | :heavy_check_mark: |
+| impedance   | :heavy_check_mark: |
+| fitting     | :heavy_check_mark: |
+| OC-tracking | :heavy_check_mark: |
+
+
+** Why open-source?
+We have been developing and using this code for a long time. In 2020, we decided to make it open-source in order to achieve three objectives: 
+1. Increase the number of users of the code. This can also be achieved by making it free-ware. However, in order to persuade others to use and thus trust the code, it is helpful that anyone can see the code. 
+2. Transparency. All too often is the description of a numerical simulation in an academic publication no more than a few lines in the methods section. However, details matter and it should be clear what is actually being calculated in order to appreciate---or replicate!---the results. 
+3. Adaptability. Making the code available enables others to extend/adapt the code to their needs.
+
+This table shows a comparison of the different software models:
+|                          | open-source (this project) | freeware (e.g. SCAPS) | commercial |
+|--------------------------+----------------------------+-----------------------+------------|
+| transparency             | :heavy_check_mark:         | :x:                   | :x:        |
+| free                     | :heavy_check_mark:         | :heavy_check_mark:    | :x:        |
+| adaptable                | :heavy_check_mark:         | :x:                   | :x:        |
